@@ -1,0 +1,14 @@
+{
+  "description": "自定义日志 tag 速查：快捷键唤起规则列表，一键填充全局搜索框或执行关联命令，规则完全在设置中维护",
+  "cmd.search": "搜索日志 Tag",
+  "cmd.searchAndFill": "搜索日志 Tag 并应用",
+  "cmd.runCommand": "执行 Tag 关联命令",
+  "cmd.addRule": "新增 Tag 规则",
+  "cmd.deleteRule": "删除 Tag 规则",
+  "submenu.manage": "Tag 规则管理",
+  "config.title": "日志 Tag 匹配工具",
+  "config.rules.description": "全部 Tag 规则列表，可直接编辑增删。每条规则包含 `label`（描述，必填）与 `desc`（输出内容，填充到搜索框）或 `command`（要执行的命令）之一，两者都有时先填充/提示再执行命令。",
+  "config.rule.label": "规则描述（唯一，必填）",
+  "config.rule.desc": "输出内容，会填充到全局搜索框",
+  "config.rule.command": "需要执行的命令（如 adb 命令）"
+}

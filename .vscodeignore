@@ -1,0 +1,12 @@
+.vscode/**
+.gitignore
+.gitattributes
+.DS_Store
+**/.DS_Store
+.vscodeignore
+logcat.txt
+*.vsix
+*.log
+node_modules/**
+package-lock.json
+jsconfig.json

@@ -1,0 +1,14 @@
+{
+  "description": "Quick access to your own log tags: one shortcut lists your rules, then fills the global search box or runs the linked command. Rules live entirely in your settings.",
+  "cmd.search": "Search Log Tags",
+  "cmd.searchAndFill": "Search Log Tags and Apply",
+  "cmd.runCommand": "Run Tag Command",
+  "cmd.addRule": "Add Tag Rule",
+  "cmd.deleteRule": "Delete Tag Rule",
+  "submenu.manage": "Tag Rules",
+  "config.title": "Log Tag Matcher",
+  "config.rules.description": "All tag rules, editable by hand. Each rule needs a `label` (required) plus either `desc` (text that fills the global search box) or `command` (shell command to run). When both are set, the text is shown first and then the command runs.",
+  "config.rule.label": "Rule name (unique, required)",
+  "config.rule.desc": "Text that fills the global search box",
+  "config.rule.command": "Shell command to run (for example an adb command)"
+}

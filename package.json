@@ -1,0 +1,139 @@
+{
+  "name": "log-tag-matcher",
+  "displayName": "Log Tag Matcher",
+  "description": "%description%",
+  "version": "1.0.2",
+  "publisher": "shawn-tools",
+  "author": {
+    "name": "Shawn"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/goghtsui/log-tag-matcher.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": ["Other"],
+  "icon": "icon.png",
+  "keywords": ["log", "logcat", "tag", "filter", "search", "adb", "snippet", "日志"],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "l10n": "./l10n",
+  "contributes": {
+    "commands": [
+      {
+        "command": "logTagMatcher.search",
+        "title": "%cmd.search%"
+      },
+      {
+        "command": "logTagMatcher.searchAndFill",
+        "title": "%cmd.searchAndFill%"
+      },
+      {
+        "command": "logTagMatcher.runCommand",
+        "title": "%cmd.runCommand%"
+      },
+      {
+        "command": "logTagMatcher.addRule",
+        "title": "%cmd.addRule%",
+        "icon": "$(add)"
+      },
+      {
+        "command": "logTagMatcher.deleteRule",
+        "title": "%cmd.deleteRule%",
+        "icon": "$(trash)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "logTagMatcher.searchAndFill",
+          "group": "logTagMatcher@1",
+          "when": "editorTextFocus"
+        },
+        {
+          "command": "logTagMatcher.search",
+          "group": "logTagMatcher@2",
+          "when": "editorTextFocus"
+        },
+        {
+          "submenu": "logTagMatcher.manage",
+          "group": "logTagMatcher@3",
+          "when": "editorTextFocus"
+        }
+      ],
+      "logTagMatcher.manage": [
+        {
+          "command": "logTagMatcher.addRule",
+          "group": "logTagMatcher@1"
+        },
+        {
+          "command": "logTagMatcher.deleteRule",
+          "group": "logTagMatcher@2"
+        }
+      ]
+    },
+    "submenus": [
+      {
+        "id": "logTagMatcher.manage",
+        "label": "%submenu.manage%"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "logTagMatcher.searchAndFill",
+        "key": "ctrl+shift+t",
+        "mac": "cmd+shift+t"
+      },
+      {
+        "command": "logTagMatcher.search",
+        "key": "ctrl+shift+l",
+        "mac": "cmd+shift+l"
+      },
+      {
+        "command": "logTagMatcher.addRule",
+        "key": "ctrl+shift+j",
+        "mac": "cmd+shift+j"
+      },
+      {
+        "command": "logTagMatcher.deleteRule",
+        "key": "ctrl+shift+u",
+        "mac": "cmd+shift+u"
+      }
+    ],
+    "configuration": {
+      "title": "%config.title%",
+      "properties": {
+        "logTagMatcher.rules": {
+          "type": "array",
+          "default": [],
+          "markdownDescription": "%config.rules.description%",
+          "items": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "%config.rule.label%"
+              },
+              "desc": {
+                "type": "string",
+                "description": "%config.rule.desc%"
+              },
+              "command": {
+                "type": "string",
+                "description": "%config.rule.command%"
+              }
+            },
+            "required": ["label"]
+          }
+        }
+      }
+    }
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.75.0",
+    "@types/node": "^18.0.0"
+  }
+}
